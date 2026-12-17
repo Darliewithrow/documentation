@@ -75,7 +75,7 @@
     "@npmcli/eslint-config": "^6.0.0",
     "@npmcli/template-oss": "4.28.1",
     "@testing-library/dom": "^10.4.0",
-    "@testing-library/jest-dom": "^6.2.0",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.0.0",
     "babel-jest": "^30.0.0",
     "eslint": "^8.56.0",
