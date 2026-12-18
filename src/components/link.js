@@ -22,10 +22,12 @@ const getLocalPath = href => {
   return null
 }
 
+// eslint-disable-next-line no-shadow -- forwardRef display name matches the outer binding
 const GatsbyLinkWithoutSxProps = React.forwardRef(function GatsbyLinkWithoutSxProps(props, ref) {
   return <GatsbyLink ref={ref} {...omit(props, 'sx', 'underline', 'hoverColor', 'muted')} />
 })
 
+// eslint-disable-next-line no-shadow -- forwardRef display name matches the outer binding
 const Link = React.forwardRef(function Link({to, href, showUnderline = false, sx, ...props}, ref) {
   const localPath = getLocalPath(href)
 
@@ -41,6 +43,7 @@ const Link = React.forwardRef(function Link({to, href, showUnderline = false, sx
   return <PrimerLink ref={ref} href={href} sx={linkStyles} {...props} />
 })
 
+// eslint-disable-next-line no-shadow -- forwardRef display name matches the outer binding
 export const LinkNoUnderline = React.forwardRef(function LinkNoUnderline({sx, ...props}, ref) {
   return (
     <Link
