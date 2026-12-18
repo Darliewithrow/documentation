@@ -39,6 +39,7 @@ export const npmTheme = deepmerge(theme, {
 
 export const ThemeProvider = props => <Provider theme={npmTheme} {...props} />
 
+// eslint-disable-next-line no-shadow -- forwardRef display name matches the outer binding
 export const Theme = React.forwardRef(function Theme({theme: colorMode, as = Box, ...props}, ref) {
   return (
     <Provider colorMode={colorMode} nightScheme="dark_dimmed">
@@ -47,10 +48,12 @@ export const Theme = React.forwardRef(function Theme({theme: colorMode, as = Box
   )
 })
 
+// eslint-disable-next-line no-shadow -- forwardRef display name matches the outer binding
 export const LightTheme = React.forwardRef(function LightTheme(props, ref) {
   return <Theme ref={ref} theme="light" {...props} />
 })
 
+// eslint-disable-next-line no-shadow -- forwardRef display name matches the outer binding
 export const DarkTheme = React.forwardRef(function DarkTheme(props, ref) {
   return <Theme ref={ref} theme="dark" {...props} />
 })
