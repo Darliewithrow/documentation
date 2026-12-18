@@ -5,9 +5,7 @@
 
 !**/.gitignore
 !/.commitlintrc.js
-!/.eslint.config.js
-!/.eslintrc.js
-!/.eslintrc.local.*
+!/eslint.config.mjs
 !/.git-blame-ignore-revs
 !/.github/
 !/.gitignore
