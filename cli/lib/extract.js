@@ -46,17 +46,32 @@ const unpackTarball = async ({release, cwd, dir}) => {
     )
   }
 
-  const extract = () =>
-    tar.x({
+  await pacote.tarball.stream(`npm@${release.version}`, stream =>
+    tar.extract({
+      input: stream,
       cwd,
       strip: dirParts.length + strip,
       transform: ({path}) => {
         result.push(path)
         log.verbose(release.id, path)
-        return new Transform({
-          path,
-          release,
-          format,
+        // tar 8 transform streams are web TransformStreams; collect the
+        // entry and run the same synchronous markdown transform on flush
+        const chunks = []
+        return new TransformStream({
+          transform: chunk => {
+            chunks.push(Buffer.from(chunk))
+          },
+          flush: controller => {
+            controller.enqueue(
+              new TextEncoder().encode(
+                Transform.sync(Buffer.concat(chunks), {
+                  path,
+                  release,
+                  format,
+                }),
+              ),
+            )
+          },
         })
       },
       filter: path => {
@@ -64,16 +79,7 @@ const unpackTarball = async ({release, cwd, dir}) => {
         const prefixParts = pathParts.slice(strip, dirParts.length + strip)
         return join(...prefixParts) === join(...dirParts)
       },
-    })
-
-  await pacote.tarball.stream(
-    `npm@${release.version}`,
-    stream =>
-      new Promise((res, rej) => {
-        stream.on('end', res)
-        stream.on('error', rej)
-        stream.pipe(extract())
-      }),
+    }),
   )
 
   await Promise.all(result.map(f => fs.rename(join(cwd, f), join(cwd, f.replace('.md', '.mdx')))))
