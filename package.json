@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/npm/documentation.git"
+    "url": "git+https://github.com/Darliewithrow/documentation.git"
   },
   "private": true,
   "scripts": {
@@ -76,7 +76,7 @@
     "@eslint/js": "^10.0.1",
     "@github/prettier-config": "^0.0.6",
     "@npmcli/eslint-config": "^6.0.0",
-    "@npmcli/template-oss": "4.28.1",
+    "@npmcli/template-oss": "5.3.0",
     "@testing-library/dom": "^10.4.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.0.0",
@@ -107,7 +107,7 @@
   },
   "templateOSS": {
     "//@npmcli/template-oss": "This file is partially managed by @npmcli/template-oss. Edits may be overwritten.",
-    "version": "4.28.1",
+    "version": "5.3.0",
     "content": "./scripts/template-oss",
     "dependabotInterval": "weekly",
     "allowPaths": [
