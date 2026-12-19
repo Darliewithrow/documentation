@@ -1,5 +1,5 @@
 import React from 'react'
-import {Button, ActionList, Box, Text} from '@primer/react'
+import {Button, ActionList, Box, Text} from '@primer/styled-react'
 import {XIcon, SearchIcon} from '@primer/octicons-react'
 import {AnimatePresence, motion} from 'framer-motion'
 import {FocusOn} from 'react-focus-on'

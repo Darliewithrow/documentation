@@ -1,4 +1,4 @@
-import {Box} from '@primer/react'
+import {Box} from '@primer/styled-react'
 import React from 'react'
 import NavItems from './nav-items'
 import {FULL_HEADER_HEIGHT} from '../constants'

@@ -1,4 +1,4 @@
-import {TextInput as PrimerTextInput, themeGet} from '@primer/react'
+import {TextInput as PrimerTextInput, themeGet} from '@primer/styled-react'
 import styled from 'styled-components'
 
 const TextInput = styled(PrimerTextInput)`

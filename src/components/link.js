@@ -1,5 +1,5 @@
 import React from 'react'
-import {Link as PrimerLink} from '@primer/react'
+import {Link as PrimerLink} from '@primer/styled-react'
 import {Link as GatsbyLink} from 'gatsby'
 import omit from '../util/omit'
 

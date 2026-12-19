@@ -1,5 +1,5 @@
 import React from 'react'
-import {Box, themeGet} from '@primer/react'
+import {Box, themeGet} from '@primer/styled-react'
 import styled from 'styled-components'
 import Link from './link'
 import {SCROLL_MARGIN_TOP, SKIP_TO_CONTENT_ID} from '../constants'

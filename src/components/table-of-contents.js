@@ -1,5 +1,6 @@
 import React from 'react'
-import {Heading, Box, Details, useDetails, Button, NavList} from '@primer/react'
+import {Details, useDetails, NavList} from '@primer/react'
+import {Heading, Box, Button} from '@primer/styled-react'
 import {ChevronDownIcon, ChevronRightIcon} from '@primer/octicons-react'
 import {SCROLL_MARGIN_TOP} from '../constants'
 import usePage from '../hooks/use-page'
@@ -29,10 +30,7 @@ const TableOfContents = ({'aria-labelledby': ariaLabelledBy, items, depth = 1, .
   <NavList
     aria-labelledby={ariaLabelledBy}
     {...props}
-    sx={{
-      textDecoration: 'underline',
-      ...props.sx,
-    }}
+    style={{textDecoration: 'underline', ...props.style}}
   >
     <TableOfContentsItems items={items} depth={depth} />
   </NavList>
@@ -52,11 +50,11 @@ export const Mobile = withTableOfContents(({items}) => {
     <Box sx={{display: ['block', null, 'none'], mb: 3, mt: 4}}>
       <Details
         {...getDetailsProps()}
-        sx={{
+        style={{
           borderStyle: 'solid',
           borderWidth: 1,
-          borderColor: 'border.muted',
-          borderRadius: 2,
+          borderColor: 'var(--borderColor-muted)',
+          borderRadius: 6,
         }}
       >
         <Button
@@ -106,7 +104,7 @@ export const Desktop = withTableOfContents(({items}) => (
         overflowY: 'auto',
       }}
     >
-      <TableOfContents aria-labelledby="toc-heading" items={items} sx={{ml: -2}} />
+      <TableOfContents aria-labelledby="toc-heading" items={items} style={{marginLeft: -8}} />
     </Box>
   </Box>
 ))

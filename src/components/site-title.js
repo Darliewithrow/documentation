@@ -1,5 +1,5 @@
 import React from 'react'
-import {Box} from '@primer/react'
+import {Box} from '@primer/styled-react'
 import Link from './link'
 import useSiteMetadata from '../hooks/use-site-metadata'
 

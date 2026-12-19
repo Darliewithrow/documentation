@@ -1,10 +1,23 @@
 import React from 'react'
-import {ActionList, ActionMenu, Box} from '@primer/react'
+import {ActionMenu} from '@primer/react'
+import {ActionList, Box} from '@primer/styled-react'
 import * as getNav from '../util/get-nav'
 import usePage from '../hooks/use-page'
 import {LinkNoUnderline} from './link'
 import useLocationChange from '../hooks/use-location-change'
 import styled from 'styled-components'
+
+const StyledActionMenuButton = styled(ActionMenu.Button)`
+  width: 100%;
+  @media (min-width: 768px) {
+    width: auto;
+  }
+  &:focus-visible {
+    outline: 2px solid;
+    outline-color: -webkit-focus-ring-color;
+    outline-offset: 1px;
+  }
+`
 
 const StyledOverlay = styled(ActionMenu.Overlay)`
   background-color: var(--bgColor-default, #ffffff) !important;
@@ -53,19 +66,9 @@ const VariantMenu = ({title, latest, current, prerelease, legacy}) => {
         Select CLI Version:
       </Box>
       <ActionMenu anchorRef={anchorRef} open={open} onOpenChange={setOpen}>
-        <ActionMenu.Button
-          aria-describedby={labelId}
-          sx={{
-            width: ['100%', null, 'auto'],
-            '&:focus-visible': {
-              outline: '2px solid',
-              outlineColor: '-webkit-focus-ring-color',
-              outlineOffset: '1px',
-            },
-          }}
-        >
+        <StyledActionMenuButton aria-describedby={labelId}>
           {title}
-        </ActionMenu.Button>
+        </StyledActionMenuButton>
         <StyledOverlay width="auto" onEscape={() => setOpen(false)}>
           <ActionList aria-labelledby={labelId}>
             <ActionList.Group>

@@ -1,5 +1,5 @@
 import React from 'react'
-import {Box} from '@primer/react'
+import {Box} from '@primer/styled-react'
 import styled from 'styled-components'
 import * as Search from './search'
 import NavDrawer from './nav-drawer'

@@ -23,7 +23,7 @@ const Breadcrumbs = () => {
   }
 
   return (
-    <PrimerBreadcrumbs sx={{mb: 4}}>
+    <PrimerBreadcrumbs style={{marginBottom: 24}}>
       {items.map(item => (
         <BreadcrumbItem key={item.url} item={item} path={pathname} />
       ))}

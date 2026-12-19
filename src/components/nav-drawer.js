@@ -1,5 +1,5 @@
 import React from 'react'
-import {Button, Box} from '@primer/react'
+import {Button, Box} from '@primer/styled-react'
 import {XIcon, ThreeBarsIcon} from '@primer/octicons-react'
 import NavItems from './nav-items'
 import {useIsMobile} from '../hooks/use-breakpoint'

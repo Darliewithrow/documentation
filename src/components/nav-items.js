@@ -1,5 +1,6 @@
 import React from 'react'
-import {Box, NavList} from '@primer/react'
+import {NavList} from '@primer/react'
+import {Box} from '@primer/styled-react'
 import {LinkExternalIcon} from '@primer/octicons-react'
 import Link from './link'
 import * as getNav from '../util/get-nav'
@@ -18,7 +19,7 @@ const NavItem = ({item, path, depth}) => {
       to={item.url}
       defaultOpen={items && isCurrent}
       aria-current={isCurrent ? 'page' : null}
-      sx={{fontSize: depth === 1 ? 2 : 1}}
+      style={{fontSize: depth === 1 ? 16 : 14}}
     >
       {item.title}
       {items ? (
@@ -43,7 +44,7 @@ const NavItems = ({items, path, depth = 1}) => (
 )
 
 const ExternalNavItem = ({title, ...props}) => (
-  <NavList.Item sx={{fontSize: 2}} {...props}>
+  <NavList.Item style={{fontSize: 16}} {...props}>
     {title}
     <NavList.TrailingVisual>
       <LinkExternalIcon />
