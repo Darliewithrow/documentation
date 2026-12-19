@@ -1,5 +1,5 @@
 import React from 'react'
-import {useTheme} from '@primer/react'
+import {useTheme} from '@primer/styled-react'
 
 const getMatches = query => (typeof window !== 'undefined' ? window.matchMedia(query).matches : false)
 
