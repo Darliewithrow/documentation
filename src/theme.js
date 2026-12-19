@@ -1,5 +1,5 @@
 import React from 'react'
-import {ThemeProvider as Provider, theme, Box} from '@primer/react'
+import {ThemeProvider as Provider, theme, Box} from '@primer/styled-react'
 import deepmerge from 'deepmerge'
 
 export const NPM_RED = '#cb3837'

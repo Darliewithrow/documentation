@@ -1,5 +1,5 @@
 import React from 'react'
-import {BaseStyles, themeGet, Box} from '@primer/react'
+import {BaseStyles, themeGet, Box} from '@primer/styled-react'
 import {createGlobalStyle} from 'styled-components'
 import Slugger from 'github-slugger'
 import Header from './components/header'
