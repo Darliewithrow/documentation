@@ -1,6 +1,6 @@
 import React from 'react'
-import {Box, Heading, themeGet} from '@primer/react'
-import {Octicon} from '@primer/react/deprecated'
+import {Box, Heading, themeGet} from '@primer/styled-react'
+import {Octicon} from '@primer/styled-react/deprecated'
 import styled from 'styled-components'
 import {variant as styledVariant} from 'styled-system'
 import {LinkIcon} from '@primer/octicons-react'

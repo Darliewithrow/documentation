@@ -1,5 +1,5 @@
 import React from 'react'
-import {Box} from '@primer/react'
+import {Box} from '@primer/styled-react'
 import Link from '../components/link'
 import * as getNav from '../util/get-nav'
 import usePage from '../hooks/use-page'
