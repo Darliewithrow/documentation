@@ -192,7 +192,7 @@ export const UnorderedList = styled.ul`
   }
 `
 
-export const OrderedList = styled(UnorderedList).attrs({as: 'ol'})
+export const OrderedList = styled(UnorderedList).attrs({as: 'ol'})``
 
 export const Paragraph = styled.p`
   margin: 0 0 ${themeGet('space.3')};
