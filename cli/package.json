@@ -26,7 +26,7 @@
     "pacote": "^22.0.2",
     "proc-log": "^7.0.0",
     "semver": "^7.8.6",
-    "tar": "^8.2.1",
+    "tar": "^8.2.2",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
